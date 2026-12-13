@@ -16,6 +16,36 @@
 window.PUBLICATIONS = [
   /* ---------- 2026 ---------- */
   {
+    type: "conference", topic: "society", year: 2026,
+    authors: "Yeo, S. & Lee, H.",
+    title: "데이터 파생 주기 토큰의 시계열 트랜스포머 융합 방식 비교",
+    map_text: "Comparison of fusion methods for data-derived periodic tokens in time-series transformers",
+    venue: "2026 한국소프트웨어종합학술대회 (KSC 2026)",
+    details: "",
+    doi: "",
+    note: ""
+  },
+  {
+    type: "conference", topic: "society", year: 2026,
+    authors: "Jeon, S., Tae, H. & Lee, H.",
+    title: "기준 감정 궤적 기반의 정서지원 대화형 AI 아키텍처",
+    map_text: "Emotional support conversational AI architecture based on reference emotion trajectories",
+    venue: "2026 한국소프트웨어종합학술대회 (KSC 2026)",
+    details: "",
+    doi: "",
+    note: ""
+  },
+  {
+    type: "conference", topic: "society", year: 2026,
+    authors: "No, A., Kim, B. & Lee, H.",
+    title: "시계열 딥러닝 기반 하천 수위 예측 및 홍수 위험도 평가 프레임워크 개발",
+    map_text: "Time-series deep learning framework for river water level prediction and flood risk assessment",
+    venue: "2026 한국소프트웨어종합학술대회 (KSC 2026)",
+    details: "",
+    doi: "",
+    note: ""
+  },
+  {
     type: "journal", topic: "crypto", year: 2026,
     authors: "Jung, H. S., & Lee, H.",
     title: "Discourse Frames and Their Temporal Associations with Media Attention under Technological Uncertainty: Evidence from Bitcoin–Quantum Discourse",
