@@ -39,8 +39,6 @@
     crypto: { label: "Crypto & finance", icon: '<path d="M9 5v4"/><rect width="4" height="6" x="7" y="9" rx="1"/><path d="M9 15v2"/><path d="M17 3v2"/><rect width="4" height="8" x="15" y="5" rx="1"/><path d="M17 13v3"/><path d="M3 3v16a2 2 0 0 0 2 2h16"/>' },
     society: { label: "AI & society", icon: '<path d="M18 21a8 8 0 0 0-16 0"/><circle cx="10" cy="8" r="5"/><path d="M22 20c0-3.37-2-6.5-4-8a5 5 0 0 0-.45-8.3"/>' }
   };
-  /* map regions (in a 1000 x 520 box): one per research area */
-  var REGION = { esg: [175, 290, 130, 165], society: [500, 270, 140, 180], crypto: [825, 290, 130, 165] };
 
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
   function icon(topic, size) { return '<svg class="i" viewBox="0 0 24 24" aria-hidden="true"' + (size ? ' style="width:' + size + 'px;height:' + size + 'px"' : "") + ">" + TOPICS[topic].icon + "</svg>"; }
@@ -112,29 +110,36 @@
     elList.scrollTop = 0;
   }
 
-  /* map positions: from data/paper-map.js; papers not there yet get a free spot in their area */
-  var placed = [];
+  /* paper map (1000 x 520 box): positions and links from data/paper-map.js.
+     A paper not in the map yet gets a free spot, without links, until tools/build_map.py is run again. */
+  var POINTS = MAP.points || {}, byKey = {}, placed = [];
   PUBS.forEach(function (p) {
-    var m = MAP[key(p.map_text || p.title)] || MAP[key(p.title)];
-    if (m) { p.x = m[0] * 10; p.y = m[1] * 5.2; placed.push(p); }
+    p.key = key(p.title);
+    byKey[p.key] = p;
+    var m = POINTS[p.key];
+    if (m) { p.x = m[0] * 1000; p.y = m[1] * 520; placed.push(p); }
   });
   PUBS.forEach(function (p) {
     if (p.x != null) return;
-    var R = REGION[p.topic];
-    for (var k = 0; k < 600; k++) {
-      var a = k * 2.39996, r = Math.sqrt(k / 600);
-      var x = R[0] + Math.cos(a) * r * R[2], y = R[1] + Math.sin(a) * r * R[3];
-      if (placed.every(function (o) { return Math.hypot(o.x - x, o.y - y) > 34; })) { p.x = x; p.y = y; break; }
+    for (var k = 0; k < 2000; k++) {
+      var a = k * 2.39996, r = Math.sqrt(k / 2000);
+      var x = 500 + Math.cos(a) * r * 460, y = 260 + Math.sin(a) * r * 230;
+      if (placed.every(function (o) { return Math.hypot(o.x - x, o.y - y) > 32; })) { p.x = x; p.y = y; break; }
     }
-    if (p.x == null) { p.x = R[0]; p.y = R[1]; }
+    if (p.x == null) { p.x = 500; p.y = 260; }
     placed.push(p);
   });
+  var LINKS = (MAP.links || []).map(function (l) { return { a: byKey[l[0]], b: byKey[l[1]], w: l[2] }; })
+    .filter(function (l) { return l.a && l.b; });
+
   function renderMap() {
-    var html = "";
-    Object.keys(TOPICS).forEach(function (t) {
-      var R = REGION[t], n = PUBS.filter(function (p) { return p.topic === t; }).length;
-      html += '<span class="map__label t-' + t + '" style="left:' + (R[0] / 10) + "%;top:" + ((R[1] - R[3] - 34) / 5.2) + '%">' + esc(TOPICS[t].label) + " · " + n + "</span>";
+    var lines = LINKS.map(function (l) {
+      var on = l.a.id === state.sel || l.b.id === state.sel;
+      var dim = !(match(l.a) || match(l.b));
+      return '<line class="link' + (on ? " link--on" : "") + (dim ? " link--dim" : "") + '" x1="' + l.a.x.toFixed(1) + '" y1="' + l.a.y.toFixed(1) + '" x2="' + l.b.x.toFixed(1) + '" y2="' + l.b.y.toFixed(1) + '" stroke-width="' + (1 + Math.min(l.w, 0.5) * 3).toFixed(2) + '"/>';
     });
+    lines.sort(function (x, y) { return (x.indexOf("link--on") > -1) - (y.indexOf("link--on") > -1); });
+    var html = '<svg class="map__links" viewBox="0 0 1000 520" preserveAspectRatio="none" aria-hidden="true">' + lines.join("") + "</svg>";
     PUBS.forEach(function (p) {
       html += '<button type="button" class="dot t-' + p.topic + (p.type === "conference" ? " dot--hollow" : "") + (match(p) ? "" : " dot--dim") + '" data-id="' + p.id + '" aria-pressed="' + (state.sel === p.id) + '" aria-label="' + esc(p.id + " · " + p.title) + '" title="' + esc(p.id + " · " + p.title) + '" style="left:' + (p.x / 10).toFixed(2) + "%;top:" + (p.y / 5.2).toFixed(2) + '%"><span></span></button>';
     });
@@ -142,6 +147,10 @@
     var s = PUBS.filter(function (p) { return p.id === state.sel; })[0] || PUBS[0];
     elSel.innerHTML = '<ul class="publist" style="padding:0;max-height:none">' + paper(s) + "</ul>";
   }
+  var legend = document.getElementById("map-legend");
+  if (legend) legend.innerHTML = Object.keys(TOPICS).map(function (t) {
+    return '<span class="t-' + t + '"><i></i>' + esc(TOPICS[t].label) + " " + PUBS.filter(function (p) { return p.topic === t; }).length + "</span>";
+  }).join("") + '<span class="maplegend__note">Lines link papers with similar titles</span>';
   function renderView() {
     var list = state.view === "list";
     document.getElementById("list-view").hidden = !list;

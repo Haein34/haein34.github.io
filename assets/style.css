@@ -80,9 +80,9 @@ button:focus-visible, a:focus-visible { outline: 3px solid #93C5FD; outline-offs
 .orcid { width: 18px; height: 18px; border-radius: 50%; background: #A6CE39; color: #fff; font: 700 9px/18px Inter, sans-serif; text-align: center; letter-spacing: -0.02em; }
 
 /* topic colours */
-.t-crypto { --c: var(--crypto); --ct: var(--crypto-t); }
-.t-esg { --c: var(--esg); --ct: var(--esg-t); }
-.t-society { --c: var(--society); --ct: var(--society-t); }
+.t-crypto { --c: var(--crypto); --ct: var(--crypto-t); --ch: rgba(234, 88, 12, 0.16); }
+.t-esg { --c: var(--esg); --ct: var(--esg-t); --ch: rgba(5, 150, 105, 0.16); }
+.t-society { --c: var(--society); --ct: var(--society-t); --ch: rgba(37, 99, 235, 0.16); }
 
 /* publications header */
 .pubhead { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 16px; }
@@ -145,9 +145,16 @@ button:focus-visible, a:focus-visible { outline: 3px solid #93C5FD; outline-offs
 /* map view */
 .mapbox { border: 1px solid var(--line); border-radius: 16px; overflow: hidden; }
 .map { position: relative; width: 100%; aspect-ratio: 1000 / 520; background: #F8FAFC; }
-.map__label { position: absolute; transform: translateX(-50%); font: 600 15px "Space Grotesk", sans-serif; white-space: nowrap; color: var(--ct); }
+.maplegend { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 18px; padding: 12px 20px; border-bottom: 1px solid var(--line2); font-size: 13px; color: var(--ink2); }
+.maplegend span { display: flex; align-items: center; gap: 6px; }
+.maplegend i { width: 10px; height: 10px; border-radius: 50%; background: var(--c); }
+.maplegend__note { margin-left: auto; color: var(--muted2); }
+.map__links { position: absolute; inset: 0; width: 100%; height: 100%; }
+.link { stroke: #CBD5E1; stroke-linecap: round; vector-effect: non-scaling-stroke; transition: opacity .15s; }
+.link--on { stroke: #334155; }
+.link--dim { opacity: 0.2; }
 .dot { position: absolute; width: 28px; height: 28px; margin: -14px 0 0 -14px; padding: 0; border: 0; background: transparent; cursor: pointer; display: flex; align-items: center; justify-content: center; transition: opacity .15s; }
-.dot span { width: 15px; height: 15px; border-radius: 50%; border: 2.5px solid var(--c); background: var(--c); }
+.dot span { width: 14px; height: 14px; border-radius: 50%; border: 2.5px solid var(--c); background: var(--c); box-shadow: 0 0 0 5px var(--ch); transition: transform .15s; }
 .dot--hollow span { background: #fff; }
 .dot--dim { opacity: 0.18; }
 .dot:hover span { transform: scale(1.25); }
