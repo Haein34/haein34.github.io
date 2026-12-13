@@ -115,7 +115,7 @@ window.PUBLICATIONS = [
     title: "Analyzing Korean Children's Speech Data for Early Childhood Educational Services: Age-Specific Insights from Text and Audio Analysis",
     venue: "Royal Society Open Science",
     details: "13(8), rsos252306",
-    doi: "",
+    doi: "10.1098/rsos.252306",
     note: "SCIE, JCR 2025 IF=3.0, Q2 in Multidisciplinary Sciences"
   },
   {
@@ -316,7 +316,7 @@ window.PUBLICATIONS = [
     title: "Comparing Social Media and News Articles on Climate Change: Different Viewpoints Revealed",
     venue: "KSII Transactions on Internet & Information Systems",
     details: "17(11), 2966-2986",
-    doi: "",
+    doi: "10.3837/tiis.2023.11.004",
     note: "SCIE, JCR 2022 IF=1.5 in Computer Science, Information Systems"
   },
   {
@@ -361,7 +361,7 @@ window.PUBLICATIONS = [
     title: "ESG Discourse Analysis Through BERTopic: Comparing News Articles and Academic Papers",
     venue: "Computers, Materials & Continua",
     details: "75(3), 6023-6037",
-    doi: "",
+    doi: "10.32604/cmc.2023.039104",
     note: "SCIE, JCR 2021 IF=3.860, FWCI=2.36, Q2 in Computer Science, Information Systems"
   },
   {
@@ -379,7 +379,7 @@ window.PUBLICATIONS = [
     title: "What rather than how: A DMR topic modeling analysis of news coverage on the British Museum",
     venue: "2023 IEEE International Conference on Big Data and Smart Computing (BigComp)",
     details: "167-173",
-    doi: "",
+    doi: "10.1109/BigComp57234.2023.00036",
     note: ""
   },
   {
@@ -407,7 +407,7 @@ window.PUBLICATIONS = [
     title: "Network analysis of open innovation in the era of the Fourth Industrial Revolution",
     venue: "Asian Journal of Technology Innovation",
     details: "30(3), 538-558",
-    doi: "",
+    doi: "10.1080/19761597.2021.1905013",
     note: "SSCI, JCR 2021 IF=1.769 in Business"
   },
   {
@@ -416,7 +416,7 @@ window.PUBLICATIONS = [
     title: "Predicting User Satisfaction of Mobile Healthcare Services Using Machine Learning: Confronting the COVID-19 Pandemic",
     venue: "Journal of Organizational and End User Computing (JOEUC)",
     details: "34(6), 1-17",
-    doi: "",
+    doi: "10.4018/JOEUC.300766",
     note: "SSCI, JCR 2021 IF=7.4, Q1 in Computer Science & Information Systems"
   },
   {
@@ -443,7 +443,7 @@ window.PUBLICATIONS = [
     title: "Enhancing the Prediction of User Satisfaction with Metaverse Service Through Machine Learning",
     venue: "Computers, Materials and Continua",
     details: "72(3), 4983-4997",
-    doi: "",
+    doi: "10.32604/cmc.2022.027943",
     note: "SCIE, JCR 2020 IF=3.772, Q2 in Computer Science, Information Systems"
   },
   {
@@ -452,7 +452,7 @@ window.PUBLICATIONS = [
     title: "My video game console is so cool! A coolness theory-based model for intention to use video game consoles",
     venue: "Technological Forecasting and Social Change",
     details: "176, 121451",
-    doi: "",
+    doi: "10.1016/j.techfore.2021.121451",
     note: "SSCI, JCR 2020 IF=8.593, Q1 in Regional & Urban Planning"
   },
   /* ---------- 2021 ---------- */
