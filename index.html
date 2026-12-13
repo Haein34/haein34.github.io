@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Haein Lee · SCT Lab, Dongguk University</title>
+<meta name="description" content="Haein Lee (이해인), Assistant Professor at Dongguk University. Deep learning and natural language processing for computational social science, ESG and finance.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=Noto+Sans+KR:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="wrap">
+
+<header class="top">
+  <div class="brand">
+    <span class="brand__mark" aria-hidden="true">HL</span>
+    <span>Haein Lee <span class="brand__sub">· SCT Lab</span></span>
+  </div>
+  <nav class="links" aria-label="Profiles">
+    <a class="iconbtn" href="https://scholar.google.com/citations?user=W8CyEAcAAAAJ" aria-label="Google Scholar" title="Google Scholar"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg></a>
+    <a class="iconbtn" href="https://github.com/Haein34" aria-label="GitHub" title="GitHub"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m16 18 6-6-6-6"/><path d="m8 6-6 6 6 6"/></svg></a>
+    <a class="iconbtn" href="https://www.researchgate.net/profile/Haein-Lee-17" aria-label="ResearchGate" title="ResearchGate"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg></a>
+    <a class="iconbtn" href="https://for-ai-master.tistory.com" aria-label="Blog" title="Blog"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg></a>
+    <a class="cta" href="mailto:lhi00034@dongguk.edu">Contact</a>
+  </nav>
+</header>
+
+<main id="main">
+<section class="card hero">
+  <div class="photo">
+    <span aria-hidden="true">HL</span>
+    <img src="assets/profile.jpg" alt="Haein Lee" onerror="this.remove()">
+  </div>
+  <div class="hero__text">
+    <p class="eyebrow">Assistant Professor · Dongguk University</p>
+    <h1>Haein Lee <span class="ko">이해인</span></h1>
+    <p class="lead">Deep learning and natural language processing for computational social science, ESG and finance.</p>
+  </div>
+  <div class="stats">
+    <div class="stat"><b id="stat-pubs">46</b><span>Publications</span></div>
+    <div class="stat"><b id="stat-journals">32</b><span>Journal articles</span></div>
+    <div class="stat"><b>3</b><span>Editorial boards</span></div>
+    <div class="stat"><b>3</b><span>Funded projects as PI</span></div>
+  </div>
+</section>
+
+<div class="tabs" role="tablist" aria-label="Sections">
+  <button class="tab" role="tab" id="tab-about" aria-controls="about" aria-selected="true">About</button>
+  <button class="tab" role="tab" id="tab-publications" aria-controls="publications" aria-selected="false">Publications</button>
+  <button class="tab" role="tab" id="tab-projects" aria-controls="projects" aria-selected="false">Projects</button>
+  <button class="tab" role="tab" id="tab-awards" aria-controls="awards" aria-selected="false">Awards</button>
+  <button class="tab" role="tab" id="tab-teaching" aria-controls="teaching" aria-selected="false">Teaching</button>
+</div>
+
+<!-- ============ About ============ -->
+<section class="card panel" id="about" role="tabpanel" aria-labelledby="tab-about">
+  <div class="cols">
+    <div class="col col--wide">
+      <h2>About</h2>
+      <p class="body">I am an Assistant Professor at Dongguk University, with joint appointments in the School of Interdisciplinary Studies, the Department of Computer Science and Artificial Intelligence, and Dharma College, where I lead the SCT Lab. My work builds language models and machine learning methods to read social, corporate and market data at scale.</p>
+      <h3 class="label">Research interests</h3>
+      <ul class="tags">
+        <li>Deep learning</li><li>Machine learning</li><li>NLP</li><li>Data mining</li><li>Computational social science</li><li>ESG &amp; finance</li>
+      </ul>
+    </div>
+    <div class="col">
+      <h2>Career</h2>
+      <ol class="career">
+        <li><span>2025.09 – now</span>Assistant Professor, Dongguk University</li>
+        <li><span>2025.03 – 2025.08</span>Postdoctoral Researcher, SKKU Interaction Science Research Center</li>
+        <li><span>2025.02</span>Ph.D. in Applied AI, Sungkyunkwan University</li>
+        <li><span>2024.10 – 2025.08</span>Visiting Research Fellow, Advanced Institute of Convergence Technology</li>
+        <li><span>2022.09 – 2025.08</span>University Lecturer, Sungkyunkwan University</li>
+        <li><span>2021.02</span>B.S. in Physics, University of Seoul</li>
+      </ol>
+      <h3 class="label">Editorial boards</h3>
+      <p class="small"><i>Information Processing &amp; Management</i> · <i>Discover Artificial Intelligence</i> · KADS</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Publications (filled from data/publications.js) ============ -->
+<section class="card panel" id="publications" role="tabpanel" aria-labelledby="tab-publications" hidden>
+  <div class="pubhead">
+    <h2>Publications</h2>
+    <div class="pubhead__tools">
+      <div class="chips" id="topic-chips" role="group" aria-label="Filter by research area"></div>
+      <div class="seg" role="group" aria-label="View">
+        <button type="button" id="view-list" aria-pressed="true"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h.01"/><path d="M3 12h.01"/><path d="M3 19h.01"/><path d="M8 5h13"/><path d="M8 12h13"/><path d="M8 19h13"/></svg>List</button>
+        <button type="button" id="view-map" aria-pressed="false"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m10.586 5.414-5.172 5.172"/><path d="m18.586 13.414-5.172 5.172"/><path d="M6 12h12"/><circle cx="12" cy="20" r="2"/><circle cx="12" cy="4" r="2"/><circle cx="20" cy="12" r="2"/><circle cx="4" cy="12" r="2"/></svg>Map</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="pubbox" id="list-view">
+    <div class="years" id="year-list" role="group" aria-label="Filter by year"></div>
+    <div class="pubmain">
+      <div class="pubmain__head">
+        <p><b id="list-title">2026</b> <span id="list-count"></span></p>
+        <p class="legend"><span><i class="sq sq--key"></i>Journal article</span><span><i class="sq sq--key sq--hollow"></i>Conference paper</span></p>
+      </div>
+      <ol class="publist" id="pub-list"></ol>
+      <p class="empty" id="pub-empty" hidden>No papers in this area for this year.</p>
+    </div>
+  </div>
+
+  <div class="mapbox" id="map-view" hidden>
+    <div class="map" id="paper-map"></div>
+    <div class="mapsel" id="map-selected"></div>
+    <p class="caption">Each dot is a paper, grouped by research area; within a group, papers with similar titles sit closer. Filled dots are journal articles, hollow dots conference papers. Select a dot to see the paper.</p>
+  </div>
+  <noscript><p>Turn on JavaScript to see the publication list.</p></noscript>
+</section>
+
+<!-- ============ Projects ============ -->
+<section class="card panel" id="projects" role="tabpanel" aria-labelledby="tab-projects" hidden>
+  <h2>Research Projects</h2>
+  <h3 class="sub">As Principal Investigator <span class="count">3</span></h3>
+  <div class="pigrid">
+    <div class="picard"><p class="when">2026.03 – 2029.02</p><p class="what">OrchestrESG: multi-agent LLM system for trustworthy ESG reporting</p><p class="who">Ministry of Science and ICT (MSIT)</p></div>
+    <div class="picard"><p class="when">2026.05 – 2028.05</p><p class="what">Early-career research grant</p><p class="who">Korean Institute of Information Scientists and Engineers (KIISE)</p></div>
+    <div class="picard"><p class="when">2025.09 – 2026.08</p><p class="what">AI discourse analysis of sustainability and trust in technology</p><p class="who">Dongguk University</p></div>
+  </div>
+  <h3 class="sub">As Participating Researcher <span class="count count--muted">9</span></h3>
+  <ul class="rows rows--wide">
+    <li><span>2024.10 – 2025.08</span><div><p class="what">AI companion for young children</p><p class="who">STEAM Research, NRF · as visiting research fellow</p></div></li>
+    <li><span>2023.04 – 2024.12</span><div><p class="what">Depression detection and counseling system</p><p class="who">National Research Foundation of Korea (NRF)</p></div></li>
+    <li><span>2022.10 – 2022.12</span><div><p class="what">Semantic network analysis of platform perception</p><p class="who">Korea Information Society Development Institute (KISDI)</p></div></li>
+    <li><span>2022.08 – 2023.04</span><div><p class="what">AI convergence research (second support)</p><p class="who">Sungkyunkwan University</p></div></li>
+    <li><span>2022.07 – 2022.11</span><div><p class="what">Credit evaluation and insolvency research</p><p class="who">Korean Finance Association · NICE Credit Rating</p></div></li>
+    <li><span>2022.03 – 2022.07</span><div><p class="what">AI convergence research: ESG classification from earnings calls</p><p class="who">Sungkyunkwan University</p></div></li>
+    <li><span>2021.09 – 2021.12</span><div><p class="what">Corporate bankruptcy prediction model</p><p class="who">Sungkyunkwan University</p></div></li>
+    <li><span>2021.03 – 2023.02</span><div><p class="what">Reputation crisis monitoring system</p><p class="who">National Research Foundation of Korea (NRF)</p></div></li>
+    <li><span>2021.01 – 2021.05</span><div><p class="what">Algorithm perception study</p><p class="who">Naver Corp.</p></div></li>
+  </ul>
+</section>
+
+<!-- ============ Awards ============ -->
+<section class="card panel" id="awards" role="tabpanel" aria-labelledby="tab-awards" hidden>
+  <h2>Awards &amp; Scholarships</h2>
+  <div class="cols">
+    <div class="col col--wide">
+      <h3 class="sub">Awards &amp; Honors <span class="count">14</span></h3>
+      <ul class="rows">
+        <li><span>2025</span><div><p class="what">30 Rising AI Leaders in their 30s</p><p class="who">Forbes Korea</p></div></li>
+        <li><span>Fall 2024</span><div><p class="what">Best Research Award, 1st place</p><p class="who">Dept. of Applied AI, Sungkyunkwan University</p></div></li>
+        <li><span>Spring 2024</span><div><p class="what">Best Research Award, 1st place</p><p class="who">Dept. of Applied AI, Sungkyunkwan University</p></div></li>
+        <li><span>Fall 2023</span><div><p class="what">Best Research Award, 1st place</p><p class="who">Dept. of Applied AI, Sungkyunkwan University</p></div></li>
+        <li><span>Spring 2023</span><div><p class="what">Best Research Award, 1st place</p><p class="who">Dept. of Applied AI, Sungkyunkwan University</p></div></li>
+        <li><span>2023</span><div><p class="what">Best Paper Award, 2nd place</p><p class="who">The 18th APIC-IST</p></div></li>
+        <li><span>2023</span><div><p class="what">Selected Paper Award, 3rd place</p><p class="who">The 18th APIC-IST</p></div></li>
+        <li><span>2023</span><div><p class="what">Best Paper Award, 2nd place</p><p class="who">KSII Spring Conference</p></div></li>
+        <li><span>2022</span><div><p class="what">Graduate Student Best Paper Award, 2nd place</p><p class="who">Sungkyunkwan University</p></div></li>
+        <li><span>Spring 2022</span><div><p class="what">Best Research Award, 2nd place</p><p class="who">Dept. of Applied AI, Sungkyunkwan University</p></div></li>
+        <li><span>2021</span><div><p class="what">Cyber S-TOP Best Research Award, 4th place</p><p class="who">Sungkyunkwan University</p></div></li>
+        <li><span>Fall 2016</span><div><p class="what">Best Student and President's Award</p></div></li>
+        <li><span>Fall 2015</span><div><p class="what">Best Student Award</p></div></li>
+        <li><span>Spring 2015</span><div><p class="what">Best Student Award and Scholarship</p></div></li>
+      </ul>
+    </div>
+    <div class="col">
+      <h3 class="sub">Scholarships <span class="count count--muted">6</span></h3>
+      <ul class="rows">
+        <li><span>2021 – 2024</span><div><p class="what">BK21 Scholarship</p><p class="who">Sungkyunkwan University · multiple semesters</p></div></li>
+        <li><span>2021 – 2023</span><div><p class="what">Outstanding Graduate Student Scholarship</p><p class="who">Sungkyunkwan University · multiple semesters</p></div></li>
+        <li><span>2021 – 2023</span><div><p class="what">BK21 Research Support Scholarship</p><p class="who">Sungkyunkwan University · fall semesters</p></div></li>
+        <li><span>2021, 2023</span><div><p class="what">Sim San Scholarship</p><p class="who">Sungkyunkwan University</p></div></li>
+        <li><span>Spring 2022</span><div><p class="what">URP Teaching Assistant Scholarship</p><p class="who">Sungkyunkwan University</p></div></li>
+        <li><span>Spring 2019</span><div><p class="what">Saemaul Geumgo Scholarship</p></div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Teaching ============ -->
+<section class="card panel" id="teaching" role="tabpanel" aria-labelledby="tab-teaching" hidden>
+  <div class="cols">
+    <div class="col">
+      <h2>Dongguk University</h2>
+      <ul class="bullets">
+        <li>Language, Brain, and AI <span>· 2025 –</span></li>
+        <li>AI Interaction <span>· 2025 –</span></li>
+        <li>Artistic AI: Technology Asks, Art Answers <span>· 2025 –</span></li>
+        <li>Truth, Lies, and Media <span>· 2026 –</span></li>
+        <li>Prompt-Based Generative AI and Artistic Creation <span>· 2026</span></li>
+      </ul>
+    </div>
+    <div class="col">
+      <h2>Sungkyunkwan University</h2>
+      <ul class="bullets">
+        <li>Introduction to Machine Learning <span>· undergraduate, 2022 – 2025</span></li>
+        <li>Advanced Machine Learning <span>· graduate, 2023 – 2025</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <span>© 2026 Haein Lee · SCT Lab, Dongguk University</span>
+  <span>Last updated December 2026</span>
+</footer>
+</div>
+
+<script src="data/publications.js"></script>
+<script src="data/paper-map.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
