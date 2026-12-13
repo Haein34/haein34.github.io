@@ -36,7 +36,7 @@ window.PUBLICATIONS = [
     note: ""
   },
   {
-    type: "conference", topic: "society", year: 2026,
+    type: "conference", topic: "esg", year: 2026,
     authors: "No, A., Kim, B. & Lee, H.",
     title: "시계열 딥러닝 기반 하천 수위 예측 및 홍수 위험도 평가 프레임워크 개발",
     map_text: "Time-series deep learning framework for river water level prediction and flood risk assessment",
